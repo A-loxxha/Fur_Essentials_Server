@@ -4,7 +4,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 const app = express();
-app.use(cors({ origin: ["https://a-loxxha.github.io/Fur_Essentials_Vet_Care/"] }));
+app.use(cors({ origin: ["https://a-loxxha.github.io/Fur_Essentials_Vet_Care"] }));
 
 const Product = mongoose.model("Product", new mongoose.Schema({
   id: String, title: String, description: String, price: Number,
